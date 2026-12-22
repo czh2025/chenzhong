@@ -40,15 +40,17 @@ author:
   bluesky          : "chen-zhong.bsky.social"
   linkedin         : "https://www.linkedin.com/in/chen-zhong-154987226"
 
-# Publication Category (optional — leave commented out to keep defaults)
-#publication_category:
-#  books:
-#    title: 'Books'
-#  manuscripts:
-#    title: 'Journal Articles'
-#  conferences:
-#    title: 'Conference Papers'
-
+# Publication Categories
+publication_category:
+  manuscripts:
+    title: 'Peer-Reviewed Journal Articles'
+  books:
+    title: 'Book Chapters'
+  working:
+    title: 'Working Papers'
+  reports:
+    title: 'Policy Reports'
+    
 # Site Settings
 teaser                   :
 breadcrumbs              : false
